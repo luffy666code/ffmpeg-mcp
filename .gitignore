@@ -1,0 +1,19 @@
+# Build artifacts
+dist/
+build/
+*.spec
+
+# Compiled Python
+__pycache__/
+*.pyc
+
+# Large binaries / zip
+ffmpeg.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

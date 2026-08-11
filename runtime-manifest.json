@@ -1,0 +1,28 @@
+{
+  "package": "ffmpeg-video-mcp",
+  "version": "1.0.0",
+  "runtime_source": "BtbN/FFmpeg-Builds GitHub Actions run 31312563006",
+  "source_commit": "2437e7b868da3c11872367b15f3c613b87c24819",
+  "workflow_run_date": "2026-08-09",
+  "targets": {
+    "windows-x64": {
+      "artifact_id": 9038182147,
+      "artifact_name": "ffmpeg-win64-gpl",
+      "artifact_sha256": "33d0028da4ca6c83d2984eb2589c4789b638e7c3ba9fef51fa22bd2516e1189d",
+      "ffmpeg_sha256": "9e20c7f36b1a483b429b43efbc267aa9b8452f3e04ba3eb227a0c18be0c2ccbe",
+      "ffprobe_sha256": "9e886636b6e767a4b45ebebdea4ffb1b59bb601950e3bd30f003e2e2e3dc9081"
+    },
+    "linux-x64": {
+      "artifact_id": 9038329812,
+      "artifact_name": "ffmpeg-linux64-gpl",
+      "artifact_sha256": "6978a3a8aa49cb975ffabd8ea60f0fcbf082d8eb93410e40fa4f4d3e3687b461",
+      "ffmpeg_sha256": "b85e099fc62292ae8f5f1804e8e0da43f9f66c7c52e19e13532b62186669f063",
+      "ffprobe_sha256": "e1fe205a506b90d2c2aca0b689766689637d16a8b673f4734a349ef85e9eb634"
+    }
+  },
+  "runtime_resolution": [
+    "FFMPEG_PATH/FFPROBE_PATH",
+    "bundled runtime",
+    "system PATH"
+  ]
+}
