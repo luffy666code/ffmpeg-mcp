@@ -1,2 +1,2 @@
 # ffmpeg-mcp
-基于FFmpeg提供视频和音频信息读取、格式转换、压缩、裁剪、拼接、音频提取、视频抽帧、字幕烧录、缩放、视频叠加、缩略图生成和媒体文件查找等能力，运行包内置对应系统的FFmpeg和FFprobe，无需用户单独安装FFmpeg。
+Provides video and audio metadata reading, format conversion, compression, trimming, merging, audio extraction, frame extraction, subtitle burning, scaling, video overlay, thumbnail generation, and media file search — all powered by FFmpeg. The runtime package bundles platform-native FFmpeg and FFprobe, so users do not need to install FFmpeg separately.

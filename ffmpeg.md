@@ -1,9 +1,9 @@
-name: FFmpeg视频音频处理
-note: 基于FFmpeg提供视频和音频信息读取、格式转换、压缩、裁剪、拼接、音频提取、视频抽帧、字幕烧录、缩放、视频叠加、缩略图生成和媒体文件查找等能力，运行包内置对应系统的FFmpeg和FFprobe，无需用户单独安装FFmpeg。
+name: FFmpeg Video & Audio Processing
+note: Provides video and audio metadata reading, format conversion, compression, trimming, merging, audio extraction, frame extraction, subtitle burning, scaling, video overlay, thumbnail generation, and media file search — all powered by FFmpeg. The runtime package bundles platform-native FFmpeg and FFprobe, so users do not need to install FFmpeg separately.
 command: {$McpPath}ffmpeg{$System}
 args:
 env:
-tag: 视频处理
+tag: Video Processing
 type: mcp
 version: 1.0.0
-changelog: 首次封装；融合ffmpeg-mcp-lite核心能力与video-creator/ffmpeg-mcp的视频查找、缩放、叠加和拼接思路；新增Windows和麒麟Linux x86_64跨平台Runtime Manager。
+changelog: Initial release — combines core capabilities from ffmpeg-mcp-lite with video search, scaling, overlay, and merging ideas from video-creator/ffmpeg-mcp; adds cross-platform Runtime Manager for Windows and Kylin Linux x86_64.
